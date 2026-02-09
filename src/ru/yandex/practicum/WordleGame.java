@@ -15,7 +15,7 @@ import java.util.*;
 не забудьте про специальные типы исключений для игровых и неигровых ошибок
  */
 public class WordleGame {
-    private String answer;
+    private final String answer;
     public static final int STEPS = 6;
     private WordleDictionary dictionary;
     private int stepCounter = 0;

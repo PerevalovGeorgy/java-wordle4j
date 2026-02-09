@@ -3,6 +3,7 @@ package ru.yandex.practicum;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.io.PrintWriter;
+import java.nio.charset.StandardCharsets;
 import java.util.Scanner;
 
 /*
@@ -50,7 +51,7 @@ public class Wordle {
     }
 
     private static void playGame(WordleGame game, PrintWriter logFile) {
-        Scanner scanner = new Scanner(System.in, "UTF-8");
+        Scanner scanner = new Scanner(System.in, StandardCharsets.UTF_8);
         boolean gameWon = false;
 
         System.out.println("Угадайте слово из 5 букв за 6 шагов");
