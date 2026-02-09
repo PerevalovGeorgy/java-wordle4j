@@ -1,8 +1,9 @@
 package ru.yandex.practicum;
 
+import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.AfterEach;
+
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
 

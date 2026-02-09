@@ -17,7 +17,7 @@ public class WordleDictionaryLoader {
         return readAndReformDiction("words_ru.txt");
     }
 
-    public WordleDictionary readAndReformDiction(String filePath) throws DictionaryLoadingException  {
+    public WordleDictionary readAndReformDiction(String filePath) throws DictionaryLoadingException {
         WordleDictionary wordsList = new WordleDictionary();
 
         try {
