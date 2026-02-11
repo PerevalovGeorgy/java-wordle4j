@@ -1,5 +1,7 @@
 package ru.yandex.practicum;
 
+import ru.yandex.practicum.exception.DictionaryLoadingException;
+
 import java.io.BufferedReader;
 import java.io.FileNotFoundException;
 import java.io.FileReader;
@@ -36,12 +38,9 @@ public class WordleDictionaryLoader {
         try (BufferedReader br = new BufferedReader(new FileReader(filePath, StandardCharsets.UTF_8))) {
             String line;
             while ((line = br.readLine()) != null) {
-                line = line.trim()
-                        .replaceAll("\\s", "")
-                        .toLowerCase()
-                        .replace("ё", "е");
+                line = wordsList.normalize(line);
 
-                if (!line.isBlank() && line.length() == 5 && line.matches("^[а-я]+$")) {
+                if (!line.isBlank() && line.length() == wordsList.WORDLENGTH && line.matches("^[а-я]+$")) {
                     wordsList.add(line);
                 }
             }

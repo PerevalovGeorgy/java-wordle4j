@@ -1,5 +1,7 @@
 package ru.yandex.practicum;
 
+import ru.yandex.practicum.exception.*;
+
 import java.io.FileWriter;
 import java.io.IOException;
 import java.io.PrintWriter;
@@ -59,7 +61,8 @@ public class Wordle {
 
         while (game.getStepCounter() < WordleGame.STEPS && !gameWon) {
             System.out.print("Шаг " + (game.getStepCounter() + 1) + "/6: ");
-            String input = scanner.nextLine().trim().toLowerCase().replace("ё", "е");
+            String input = scanner.nextLine();
+            input = WordleDictionary.normalize(input);
 
             logFile.println("Шаг " + (game.getStepCounter() + 1) + ": ввод - '" + input + "'");
 

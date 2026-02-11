@@ -3,6 +3,8 @@ package ru.yandex.practicum;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import ru.yandex.practicum.exception.GameOverException;
+import ru.yandex.practicum.exception.NoMoreHintsException;
 
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;

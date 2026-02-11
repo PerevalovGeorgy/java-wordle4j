@@ -1,5 +1,9 @@
 package ru.yandex.practicum;
 
+import ru.yandex.practicum.exception.GameOverException;
+import ru.yandex.practicum.exception.InvalidGameStateException;
+import ru.yandex.practicum.exception.NoMoreHintsException;
+
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -66,7 +70,7 @@ public class WordleGame {
 
     public String checkWord(String word, String answer) {
         StringBuilder result = new StringBuilder();
-        for (int i = 0; i < 5; i++) {
+        for (int i = 0; i < WordleDictionary.WORDLENGTH; i++) {
             char wordChar = word.charAt(i);
             char answerChar = answer.charAt(i);
             if (wordChar == answerChar) {

@@ -2,6 +2,9 @@ package ru.yandex.practicum;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import ru.yandex.practicum.exception.GameOverException;
+import ru.yandex.practicum.exception.InvalidGameStateException;
+import ru.yandex.practicum.exception.NoMoreHintsException;
 
 import java.util.ArrayList;
 import java.util.Arrays;

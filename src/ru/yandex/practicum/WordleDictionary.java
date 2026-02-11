@@ -1,5 +1,7 @@
 package ru.yandex.practicum;
 
+import ru.yandex.practicum.exception.DictionaryEmptyException;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
@@ -11,6 +13,7 @@ import java.util.Random;
  */
 public class WordleDictionary {
     private List<String> words;
+    public static final int WORDLENGTH = 6;
 
     public WordleDictionary() {
         this.words = new ArrayList<>();
@@ -35,5 +38,13 @@ public class WordleDictionary {
         }
         Random random = new Random();
         return wordList.get(random.nextInt(wordList.size()));
+    }
+
+    public static String normalize(String string) {
+        string = string.trim()
+                .replaceAll("\\s", "")
+                .toLowerCase()
+                .replace("ё", "е");
+        return string;
     }
 }
