@@ -13,7 +13,7 @@ import java.util.Random;
  */
 public class WordleDictionary {
     private List<String> words;
-    public static final int WORDLENGTH = 6;
+    public static final int WORDLENGTH = 5;
 
     public WordleDictionary() {
         this.words = new ArrayList<>();
